@@ -30,13 +30,13 @@
 
 buildPythonPackage rec {
   pname = "os-brick";
-  version = "7.0.0";
+  version = "7.2.0";
   pyproject = true;
 
   src = fetchPypi {
     pname = "os_brick";
     inherit version;
-    hash = "sha256-OijcBcQY+ZLnJTiIYTYQfGe4AFGlhAFEzX9z1QuewFo=";
+    hash = "sha256-8SPX2wBFXxQowRseBoMS8/oOIEQ1qty8s3Rs5NForW8=";
   };
 
   build-system = [

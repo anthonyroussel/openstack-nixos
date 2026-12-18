@@ -23,12 +23,12 @@
 
 buildPythonPackage rec {
   pname = "cursive";
-  version = "0.2.3";
+  version = "0.4.2";
   pyproject = true;
 
   src = fetchPypi {
     inherit pname version;
-    hash = "sha256-9DX2zb5qUX8FTBEFw25DbXhoEk8bIn0xD+gJ2RiowQw=";
+    hash = "sha256-tTlxcLgrIaOSxPjIqEC4eFkrkpXBduQjA4B54kA0+Kg=";
   };
 
   build-system = [

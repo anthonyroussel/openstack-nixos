@@ -28,13 +28,13 @@
 
 buildPythonPackage rec {
   pname = "oslo-cache";
-  version = "4.1.1";
+  version = "4.4.1";
   pyproject = true;
 
   src = fetchPypi {
     pname = "oslo_cache";
     inherit version;
-    hash = "sha256-HBmmBf48f3x2CIQ/KMa1KceCzDWX+Gfq0UdJ9Dm0+Tk=";
+    hash = "sha256-BE2Q+648oOeo6yIKTsWL/DaRs9DOUnESej/RnHcv/y4=";
   };
 
   build-system = [

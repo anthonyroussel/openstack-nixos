@@ -36,12 +36,12 @@
 
 buildPythonPackage rec {
   pname = "keystonemiddleware";
-  version = "12.0.0";
+  version = "14.0.0";
   pyproject = true;
 
   src = fetchPypi {
     inherit pname version;
-    hash = "sha256-I0/wtdNVQawREzljOeLW4msfeh14Z7yiI/SIBz4gfNQ=";
+    hash = "sha256-e4fyMjX74nezKige5NKzYZO0dA7VLlr5X5BW38xn+mY=";
   };
 
   build-system = [
